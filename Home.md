@@ -1,4 +1,8 @@
-Welcome to the node-http-helper wiki!
+## How to Run Tests
+
+1. `npm run build`
+2. `npm run test`
+
 
 ## Release Engineering
 
