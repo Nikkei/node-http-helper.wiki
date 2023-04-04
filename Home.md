@@ -14,3 +14,10 @@
 1. Create a new release from  ["Releases"](https://github.com/Nikkei/node-http-helper/releases).
     - Should create a version tag
     - A version tag should be `v<major>.<minor>.<patch>` format.
+
+
+## Update TypeScript
+
+We don't update it by dependabot automatically to avoid a breaking change high frequently (See [the PR that disable dependabot for TypeScript](https://github.com/Nikkei/node-http-helper/pull/122)).
+
+But this does not block to update TypeScript forever. We should update it if we have a new feature in newer TypeScript version! And then, let's release its change as breaking change as major version.
