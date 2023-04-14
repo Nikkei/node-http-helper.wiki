@@ -1,4 +1,4 @@
-_**This document is PUBLIC. Please be careful**_
+_**This document is PUBLIC. Please be careful.**_
 
 ## Setup
 
