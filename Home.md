@@ -1,3 +1,10 @@
+## Setup
+
+### Prerequisites
+
+- Node.js
+- Enable [corepack](https://nodejs.org/docs/latest-v19.x/api/corepack.html) by `corepack enable`
+
 ## How to Run Tests
 
 1. `npm run build`
