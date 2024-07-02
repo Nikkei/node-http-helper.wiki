@@ -23,7 +23,7 @@ _**This document is PUBLIC. Please be careful.**_
 1. Create a new release from  ["Releases"](https://github.com/Nikkei/node-http-helper/releases).
     - Should create a version tag
     - A version tag should be `v<major>.<minor>.<patch>` format.
-
+1. Check to start [the release automation workflow on GitHub Action](https://github.com/Nikkei/node-http-helper/actions/workflows/publish_package_to_npm.yaml).
 
 ## Update TypeScript
 
