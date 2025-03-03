@@ -9,8 +9,17 @@ _**This document is PUBLIC. Please be careful.**_
 
 ## How to Run Tests
 
-1. `npm run build`
-2. `npm run test`
+- **Install dependencies**: `npm ci`.
+- **Clean up built artifacts**:  `npm run clean`.
+    - To avoid a complex cyclic problem, this does not remove `.turbo/` (turborepo's cache files) due to this clean script is also invoked by turborepo. 
+    - **Clean up turborepo's cache files (`.turbo/`)**: e.g. `find . -name ".turbo" -type d -prune | xargs -p rm -rf`.
+- **Check type integrity**: `npm run typecheck`.
+- **Run unit tests**:  `npm run test`.
+    - **Run unit tests with updating snapshots**:   `npm run test:update_snapshots`.
+- **Run lint**:  `npm run lint`.
+    - **Fix autofixable lint problems**:  `npm run lint:fix`.
+- **Check code format**:  `npm run format:check`.
+    - **Apply code format**:  `npm run format`.
 
 
 ## Release Engineering
